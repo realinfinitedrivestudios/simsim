@@ -1,0 +1,29 @@
+{
+  "appId": "com.simsim.frontier",
+  "appName": "Sim Sim",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#0B101B",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0,
+      "launchAutoHide": false,
+      "backgroundColor": "#0B101B",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "overlaysWebView": true
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_simsim",
+      "iconColor": "#38BDF8"
+    }
+  }
+}

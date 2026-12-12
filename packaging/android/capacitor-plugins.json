@@ -1,0 +1,42 @@
+{
+  "capacitorVersion": "^8.0.0",
+  "androidTargetApi": 36,
+  "bundledWebRuntime": false,
+  "plugins": [
+    {
+      "name": "@capacitor/app",
+      "version": "^8.0.0",
+      "purpose": "Hardware back-button LIFO stack & background appStateChange flush"
+    },
+    {
+      "name": "@capacitor/filesystem",
+      "version": "^8.0.0",
+      "purpose": "Scoped Storage Directory.Data (music_vault) & Directory.Cache (shares/downloads)"
+    },
+    {
+      "name": "@capacitor/haptics",
+      "version": "^8.0.0",
+      "purpose": "Tactile keycap feedback with Web vibrate fallback"
+    },
+    {
+      "name": "@capacitor/local-notifications",
+      "version": "^8.0.0",
+      "purpose": "Strictly opt-in expedition (1001), refiner (1002), and offline cap (1003) reminders"
+    },
+    {
+      "name": "@capacitor/share",
+      "version": "^8.0.0",
+      "purpose": "Native Android FileProvider sharing for PNG postcards, PDF dossiers, and .simsim.zip"
+    },
+    {
+      "name": "@capacitor/splash-screen",
+      "version": "^8.0.0",
+      "purpose": "Manual hide on first rendered WebGL frame with 2,500ms safety timeout"
+    },
+    {
+      "name": "@capacitor/status-bar",
+      "version": "^8.0.0",
+      "purpose": "Edge-to-edge translucent status bar overlay matched to dark obsidian palette"
+    }
+  ]
+}

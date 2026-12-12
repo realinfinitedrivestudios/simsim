@@ -1,0 +1,166 @@
+@theme {
+  /* Typography */
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Surfaces (Cool Cosmic Obsidian-Slate — <5% saturation tint) */
+  --color-void: #0a0e16;
+  --color-surface-base: #111824;
+  --color-surface-elevated: #182233;
+  --color-surface-panel: rgba(15, 22, 34, 0.97);
+  --color-surface-hud: rgba(14, 20, 31, 0.88);
+  --color-surface-scrim: rgba(7, 10, 16, 0.74);
+  --color-surface-hover: #212e44;
+
+  /* Hairline Borders & Rim Speculars */
+  --color-border-subtle: rgba(186, 204, 230, 0.14);
+  --color-border-strong: rgba(186, 204, 230, 0.28);
+  --color-rim-top: rgba(255, 255, 255, 0.24);
+
+  /* Ink (High-Contrast WCAG AA + Dark-Mode Optical Compensation) */
+  --color-ink-primary: #f1f5fb;
+  --color-ink-secondary: #b2c0d6;
+  --color-ink-muted: #8294b0;
+  --color-ink-inverse: #0c121c;
+
+  /* 10% Functional Accents (Domain-Matched Cosmic Colony Palette) */
+  --color-accent-solar: #f59e0b;
+  --color-accent-solar-deep: #b45309;
+  --color-accent-solar-soft: rgba(245, 158, 11, 0.16);
+
+  --color-accent-orbital: #38bdf8;
+  --color-accent-cyan: #38bdf8;
+  --color-accent-orbital-deep: #0284c7;
+  --color-accent-orbital-soft: rgba(56, 189, 248, 0.16);
+
+  --color-accent-bio: #34d399;
+  --color-accent-bio-deep: #059669;
+  --color-accent-bio-soft: rgba(52, 211, 153, 0.16);
+
+  --color-accent-starlight: #c084fc;
+  --color-accent-starlight-deep: #7e22ce;
+  --color-accent-starlight-soft: rgba(192, 132, 252, 0.18);
+
+  --color-accent-regolith: #d6a276;
+  --color-accent-alloy: #94a3b8;
+
+  --color-accent-danger: #f87171;
+  --color-accent-danger-deep: #b91c1c;
+  --color-accent-danger-soft: rgba(248, 113, 113, 0.16);
+
+  /* Keycap Ledge Depths */
+  --color-keycap-neutral: #243248;
+  --color-keycap-neutral-ledge: #0f1623;
+  --sim-keycap-ledge: 4px;
+
+  /* Safe-area spacing for iOS/Android 16 cutouts */
+  --sim-safe-top: env(safe-area-inset-top, 0px);
+  --sim-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --sim-safe-left: env(safe-area-inset-left, 0px);
+  --sim-safe-right: env(safe-area-inset-right, 0px);
+
+  /* Radii */
+  --radius-sheet: 1.5rem;
+  --radius-card: 0.875rem;
+  --radius-keycap: 0.75rem;
+}
+
+/* Light Theme (Radix Slate/Sky high-legibility daylight palette) */
+:root[data-theme="light"] {
+  --color-void: #e8eef6;
+  --color-surface-base: #f5f8fc;
+  --color-surface-elevated: #ffffff;
+  --color-surface-panel: rgba(248, 250, 252, 0.97);
+  --color-surface-hud: rgba(244, 247, 252, 0.92);
+  --color-surface-scrim: rgba(15, 23, 42, 0.45);
+  --color-surface-hover: #e2e8f0;
+
+  --color-border-subtle: rgba(15, 23, 42, 0.14);
+  --color-border-strong: rgba(15, 23, 42, 0.30);
+  --color-rim-top: rgba(255, 255, 255, 0.88);
+
+  --color-ink-primary: #0f172a;
+  --color-ink-secondary: #334155;
+  --color-ink-muted: #475569;
+  --color-ink-inverse: #ffffff;
+
+  --color-keycap-neutral: #e2e8f0;
+  --color-keycap-neutral-ledge: #94a3b8;
+
+  --color-accent-solar: #d97706;
+  --color-accent-solar-deep: #92400e;
+  --color-accent-orbital: #0284c7;
+  --color-accent-cyan: #0284c7;
+  --color-accent-orbital-deep: #0369a1;
+  --color-accent-bio: #059669;
+  --color-accent-bio-deep: #047857;
+  --color-accent-starlight: #7c3aed;
+  --color-accent-starlight-deep: #5b21b6;
+  --color-accent-danger: #dc2626;
+  --color-accent-danger-deep: #991b1b;
+}
+
+/* High Contrast Overlay (WCAG AAA crisp structural boundaries) */
+:root[data-contrast="high"] {
+  --color-border-subtle: rgba(255, 255, 255, 0.44);
+  --color-border-strong: rgba(255, 255, 255, 0.86);
+  --color-ink-primary: #ffffff;
+  --color-ink-secondary: #e2e8f0;
+  --color-ink-muted: #cbd5e1;
+}
+
+:root[data-theme="light"][data-contrast="high"] {
+  --color-border-subtle: rgba(15, 23, 42, 0.42);
+  --color-border-strong: rgba(15, 23, 42, 0.88);
+  --color-ink-primary: #020617;
+  --color-ink-secondary: #0f172a;
+  --color-ink-muted: #1e293b;
+}
+
+/* Okabe-Ito Colorblind-Safe Palettes (Red/Green -> Blue/Orange, Tritanopia -> Vermilion/Sky) */
+:root[data-colorblind="deuteranopia"],
+:root[data-colorblind="protanopia"] {
+  --color-accent-bio: #56b4e9;
+  --color-accent-bio-deep: #0072b2;
+  --color-accent-bio-soft: rgba(86, 180, 233, 0.22);
+  --color-accent-danger: #e69f00;
+  --color-accent-danger-deep: #a66200;
+  --color-accent-danger-soft: rgba(230, 159, 0, 0.22);
+  --color-accent-solar: #f0e442;
+  --color-accent-solar-deep: #a69900;
+  --color-accent-cyan: #0072b2;
+  --color-accent-orbital: #0072b2;
+  --color-accent-orbital-deep: #004e7c;
+  --color-accent-starlight: #cc79a7;
+  --color-accent-starlight-deep: #8f4770;
+}
+
+:root[data-colorblind="tritanopia"] {
+  --color-accent-bio: #009e73;
+  --color-accent-bio-deep: #00664a;
+  --color-accent-bio-soft: rgba(0, 158, 115, 0.22);
+  --color-accent-danger: #d55e00;
+  --color-accent-danger-deep: #8f3e00;
+  --color-accent-danger-soft: rgba(213, 94, 0, 0.22);
+  --color-accent-solar: #e69f00;
+  --color-accent-solar-deep: #9c6800;
+  --color-accent-cyan: #cc79a7;
+  --color-accent-orbital: #cc79a7;
+  --color-accent-orbital-deep: #8c456b;
+  --color-accent-starlight: #56b4e9;
+  --color-accent-starlight-deep: #0072b2;
+}
+
+/* Root Font Size Scaling */
+:root[data-text-scale="compact"] {
+  font-size: 14px;
+}
+
+:root[data-text-scale="default"] {
+  font-size: 16px;
+}
+
+:root[data-text-scale="large"] {
+  font-size: 18px;
+}

@@ -1,0 +1,412 @@
+{
+  "schemaVersion": "2026.12",
+  "appName": "Sim Sim",
+  "generatedAtIso": "2026-12-12T00:00:00.000Z",
+  "zero404Guaranteed": true,
+  "summaryStats": {
+    "shippedNpmCount": 21,
+    "optionalShellSlotsCount": 12,
+    "proceduralActiveSlotsCount": 12,
+    "reconciledAtlasCount": 73,
+    "atlasCategoryCount": 7,
+    "redListRulesCount": 14,
+    "redListOverridesCount": 4,
+    "tier2VerifiedCount": 0,
+    "excludedRedFlagsCount": 0
+  },
+  "tier1NpmPackages": [
+    {
+      "id": "bom_react",
+      "packageName": "react",
+      "versionRange": "^19.0.1",
+      "role": "Declarative UI library",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "React — Copyright (c) Meta Platforms, Inc. and affiliates (MIT)",
+      "repositoryUrl": "https://github.com/facebook/react",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_react_dom",
+      "packageName": "react-dom",
+      "versionRange": "^19.0.1",
+      "role": "DOM renderer for React",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "React DOM — Copyright (c) Meta Platforms, Inc. and affiliates (MIT)",
+      "repositoryUrl": "https://github.com/facebook/react",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_vite",
+      "packageName": "vite",
+      "versionRange": "^8.3.0",
+      "role": "Static SPA bundler",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "Vite — Copyright (c) VoidZero Inc. & Vite Contributors (MIT)",
+      "repositoryUrl": "https://github.com/vitejs/vite",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_typescript",
+      "packageName": "typescript",
+      "versionRange": "^7.0.2",
+      "role": "Strict static type compiler",
+      "licenseSpdx": "Apache-2.0",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "TypeScript — Copyright (c) Microsoft Corporation (Apache-2.0)",
+      "repositoryUrl": "https://github.com/microsoft/TypeScript",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_tailwindcss",
+      "packageName": "tailwindcss",
+      "versionRange": "^4.3.3",
+      "role": "Utility CSS token compiler",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "Tailwind CSS — Copyright (c) Tailwind Labs, Inc. (MIT)",
+      "repositoryUrl": "https://github.com/tailwindlabs/tailwindcss",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_tailwind_vite",
+      "packageName": "@tailwindcss/vite",
+      "versionRange": "^4.3.3",
+      "role": "Zero-PostCSS Vite CSS v4 plugin",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "@tailwindcss/vite — Tailwind Labs, Inc. (MIT)",
+      "repositoryUrl": "https://github.com/tailwindlabs/tailwindcss",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_three",
+      "packageName": "three",
+      "versionRange": "^0.187.0",
+      "role": "WebGL2 3D scene & shader engine",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "Three.js — Copyright (c) 2010-2026 three.js authors (MIT)",
+      "repositoryUrl": "https://github.com/mrdoob/three.js",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_r3f",
+      "packageName": "@react-three/fiber",
+      "versionRange": "^9.8.2",
+      "role": "React reconciler for Three.js",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "@react-three/fiber — Poimandres Contributors (MIT)",
+      "repositoryUrl": "https://github.com/pmndrs/react-three-fiber",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_drei",
+      "packageName": "@react-three/drei",
+      "versionRange": "^10.7.9",
+      "role": "Camera, Sky, Instances & helpers",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "@react-three/drei — Poimandres Contributors (MIT)",
+      "repositoryUrl": "https://github.com/pmndrs/drei",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_zustand",
+      "packageName": "zustand",
+      "versionRange": "^5.1.0",
+      "role": "Isolated 8-slice reactive store",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "Zustand — Paul Henschel & Poimandres Contributors (MIT)",
+      "repositoryUrl": "https://github.com/pmndrs/zustand",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_zod",
+      "packageName": "zod",
+      "versionRange": "^4.6.7",
+      "role": "Schema v1..v12 runtime contract validation",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "Zod — Colin McDonnell (MIT)",
+      "repositoryUrl": "https://github.com/colinhacks/zod",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_break_eternity",
+      "packageName": "break_eternity.js",
+      "versionRange": "^2.2.2",
+      "role": "Arbitrary large number economy math",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "break_eternity.js — Patashu (MIT)",
+      "repositoryUrl": "https://github.com/Patashu/break_eternity.js",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_dexie",
+      "packageName": "dexie",
+      "versionRange": "^4.4.7",
+      "role": "Offline IndexedDB persistence wrapper",
+      "licenseSpdx": "Apache-2.0",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "Dexie.js — David Fahlander (Apache-2.0)",
+      "repositoryUrl": "https://github.com/dexie/Dexie.js",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_use_gesture",
+      "packageName": "@use-gesture/react",
+      "versionRange": "^10.3.1",
+      "role": "Touch & drag M3 bottom-sheet physics",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "@use-gesture/react — Poimandres Contributors (MIT)",
+      "repositoryUrl": "https://github.com/pmndrs/use-gesture",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_motion",
+      "packageName": "motion",
+      "versionRange": "^12.23.24",
+      "role": "M3 spring & reduced-motion animation",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "Motion — Framer B.V. (MIT)",
+      "repositoryUrl": "https://github.com/motiondivision/motion",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_lucide",
+      "packageName": "lucide-react",
+      "versionRange": "^0.546.0",
+      "role": "HUD & sheet vector icon suite",
+      "licenseSpdx": "ISC",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "Lucide Icons — Lucide Contributors (ISC / MIT subset)",
+      "repositoryUrl": "https://github.com/lucide-icons/lucide",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_dompurify",
+      "packageName": "dompurify",
+      "versionRange": "^3.5.1",
+      "role": "CVE-2026-84369 SVG sanitization shield",
+      "licenseSpdx": "Apache-2.0 OR MPL-2.0",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "DOMPurify — Cure53 (Apache-2.0 / MPL-2.0)",
+      "repositoryUrl": "https://github.com/cure53/DOMPurify",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_jspdf",
+      "packageName": "jspdf",
+      "versionRange": "^4.2.1",
+      "role": "Offline PDF dossier generator",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "jsPDF — James Hall & Contributors (MIT)",
+      "repositoryUrl": "https://github.com/parallax/jsPDF",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_jspdf_autotable",
+      "packageName": "jspdf-autotable",
+      "versionRange": "^5.0.9",
+      "role": "Offline PDF structured tables",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "jsPDF-AutoTable — Simon Bengtsson (MIT)",
+      "repositoryUrl": "https://github.com/simonbengtsson/jsPDF-AutoTable",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_jszip",
+      "packageName": "jszip",
+      "versionRange": "^3.10.2",
+      "role": "Offline .simsim.zip bundle packager (MIT elected)",
+      "licenseSpdx": "MIT OR GPL-3.0-or-later",
+      "mitElected": true,
+      "attributionRequired": true,
+      "attributionNotice": "JSZip — Stuart Knightley (MIT License Elected)",
+      "repositoryUrl": "https://github.com/Stuk/jszip",
+      "gatesPassed": 8
+    },
+    {
+      "id": "bom_lottie_web",
+      "packageName": "lottie-web",
+      "versionRange": "^5.13.0",
+      "role": "Local JSON motion graphics previewer",
+      "licenseSpdx": "MIT",
+      "mitElected": false,
+      "attributionRequired": true,
+      "attributionNotice": "lottie-web — Airbnb & Bodymovin Contributors (MIT)",
+      "repositoryUrl": "https://github.com/airbnb/lottie-web",
+      "gatesPassed": 8
+    }
+  ],
+  "tier1OptionalSlots": [
+    {
+      "id": "slot_soundtrack_explore",
+      "slotName": "Explore Horizon Soundtrack Slot",
+      "category": "audio",
+      "virtualPath": "/audio/explore_horizon.mp3",
+      "status": "procedural_active",
+      "licenseSpdx": "CC0 1.0",
+      "fallbackEngine": "src/services/defaultSoundtrackSynth.ts"
+    },
+    {
+      "id": "slot_soundtrack_build",
+      "slotName": "Colony Workshop Soundtrack Slot",
+      "category": "audio",
+      "virtualPath": "/audio/build_workshop.mp3",
+      "status": "procedural_active",
+      "licenseSpdx": "CC0 1.0",
+      "fallbackEngine": "src/services/defaultSoundtrackSynth.ts"
+    },
+    {
+      "id": "slot_soundtrack_twilight",
+      "slotName": "Twilight Drift Soundtrack Slot",
+      "category": "audio",
+      "virtualPath": "/audio/twilight_drift.mp3",
+      "status": "procedural_active",
+      "licenseSpdx": "CC0 1.0",
+      "fallbackEngine": "src/services/defaultSoundtrackSynth.ts"
+    },
+    {
+      "id": "slot_soundtrack_sprint",
+      "slotName": "Launch Sprint Soundtrack Slot",
+      "category": "audio",
+      "virtualPath": "/audio/sprint_overdrive.mp3",
+      "status": "procedural_active",
+      "licenseSpdx": "CC0 1.0",
+      "fallbackEngine": "src/services/defaultSoundtrackSynth.ts"
+    },
+    {
+      "id": "slot_ui_foley",
+      "slotName": "Quiet UI Foley Bank Slot",
+      "category": "audio",
+      "virtualPath": "/audio/ui_foley_bank.mp3",
+      "status": "procedural_active",
+      "licenseSpdx": "CC0 1.0",
+      "fallbackEngine": "src/services/uiFoleyBus.ts"
+    },
+    {
+      "id": "slot_bio_formants",
+      "slotName": "Alien Creature Formant Bank Slot",
+      "category": "audio",
+      "virtualPath": "/audio/creature_formants.mp3",
+      "status": "procedural_active",
+      "licenseSpdx": "CC0 1.0",
+      "fallbackEngine": "src/services/proceduralAudioBio.ts"
+    },
+    {
+      "id": "slot_hdr_studio",
+      "slotName": "Orbital Studio Environment HDR Slot",
+      "category": "hdri",
+      "virtualPath": "/env/room_pmrem.hdr",
+      "status": "procedural_active",
+      "licenseSpdx": "MIT",
+      "fallbackEngine": "src/scene/pmremEnvironment.ts"
+    },
+    {
+      "id": "slot_terrain_pbr",
+      "slotName": "Planetary Strata PBR Texture Slot",
+      "category": "texture",
+      "virtualPath": "/textures/planetary_strata_512.png",
+      "status": "procedural_active",
+      "licenseSpdx": "CC0 1.0",
+      "fallbackEngine": "src/scene/proceduralTextures.ts"
+    },
+    {
+      "id": "slot_water_normal",
+      "slotName": "Shoreline Water Foam Shader Slot",
+      "category": "texture",
+      "virtualPath": "/textures/water_ripple_512.png",
+      "status": "procedural_active",
+      "licenseSpdx": "CC0 1.0",
+      "fallbackEngine": "src/scene/WaterShorelineShader.ts"
+    },
+    {
+      "id": "slot_holo_scanline",
+      "slotName": "Hologram Ghost Shader Slot",
+      "category": "texture",
+      "virtualPath": "/textures/hologram_grid.png",
+      "status": "procedural_active",
+      "licenseSpdx": "CC0 1.0",
+      "fallbackEngine": "src/scene/HologramShader.ts"
+    },
+    {
+      "id": "slot_display_font",
+      "slotName": "HUD Telemetry Font Slot",
+      "category": "font",
+      "virtualPath": "/fonts/system_ui_stack.woff2",
+      "status": "procedural_active",
+      "licenseSpdx": "CC0 1.0",
+      "fallbackEngine": "src/styles/tokens.css"
+    },
+    {
+      "id": "slot_splash_emblem",
+      "slotName": "Colony Crest Emblem Slot",
+      "category": "vector",
+      "virtualPath": "/icons/simsim_crest.svg",
+      "status": "procedural_active",
+      "licenseSpdx": "MIT",
+      "fallbackEngine": "src/components/HudOverlay.tsx"
+    }
+  ],
+  "tier2VerifiedVaultAssets": [],
+  "redListOverrides": [
+    {
+      "id": "red_freepbr",
+      "name": "FreePBR (Free Tier Override)",
+      "url": "https://freepbr.com",
+      "licenseSpdx": "Commercial-Restricted (Free Tier)",
+      "reason": "FreePBR free tier carries commercial license restrictions unless upgraded; blocked by Late-2026 Red-List."
+    },
+    {
+      "id": "red_mixkit_music",
+      "name": "Mixkit Music (License Override)",
+      "url": "https://mixkit.co/free-stock-music/",
+      "licenseSpdx": "Mixkit Music Restricted",
+      "reason": "Mixkit Music License forbids standalone redistribution in games/apps and triggers YouTube Content ID claims."
+    },
+    {
+      "id": "red_pixabay_music",
+      "name": "Pixabay Music (Content ID Override)",
+      "url": "https://pixabay.com/music/",
+      "licenseSpdx": "Pixabay Content License",
+      "reason": "Pixabay Music Content License creates Content ID disputes and blocks commercial soundtrack distribution."
+    },
+    {
+      "id": "red_iconking",
+      "name": "IconKing (License Override)",
+      "url": "https://iconking.io",
+      "licenseSpdx": "Unclear / Restricted Terms",
+      "reason": "IconKing redistribution terms do not satisfy clean commercial Tier 1/Tier 2 audits."
+    }
+  ]
+}
